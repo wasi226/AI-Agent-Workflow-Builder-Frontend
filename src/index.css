@@ -1,0 +1,258 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.5;
+  color: #0f172a;
+  background: #f3f7ff;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef5ff, #f8fbff);
+  color: #0f172a;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.96;
+}
+
+button.secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+button.approve {
+  background: #10b981;
+  color: white;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #f8fafc;
+  border-right: 1px solid rgba(148, 163, 184, 0.4);
+  padding: 1.5rem;
+  color: #0f172a;
+}
+
+.sidebar h1 {
+  margin: 0 0 1.5rem;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.panel-block {
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.panel-block label, .panel-block span {
+  display: block;
+  color: #475569;
+  margin-bottom: 0.4rem;
+}
+
+select {
+  width: 100%;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  border-radius: 8px;
+  padding: 0.75rem 0.8rem;
+}
+
+.main-panel {
+  padding: 2rem;
+}
+
+.topbar, .builder-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.topbar {
+  margin-bottom: 1.5rem;
+}
+
+.topbar h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 16px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.04);
+}
+
+.workflow-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.workflow-item {
+  background: #f1f5f9;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #0f172a;
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+}
+
+.workflow-item.selected {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.step-card {
+  background: #f8fafc;
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  border-radius: 12px;
+  padding: 1rem;
+  overflow: hidden;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.step-card p {
+  margin: 0.4rem 0;
+  color: #0f172a;
+}
+
+.step-config {
+  display: block;
+  color: #475569;
+  line-height: 1.5;
+  font-size: 0.78rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  color: #0f172a;
+}
+
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.log-entry {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 0.75rem 0.8rem;
+  color: #0f172a;
+}
+
+.notice {
+  margin-top: 1rem;
+  border-radius: 10px;
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  padding: 0.8rem 1rem;
+  color: #1e3a8a;
+}
+
+.step-progress {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.progress-item {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.progress-item.running { border-color: rgba(59, 130, 246, 0.55); }
+.progress-item.paused { border-color: rgba(245, 158, 11, 0.6); }
+.progress-item.completed { border-color: rgba(16, 185, 129, 0.6); }
+
+.muted { color: #475569; }
+
+@media (max-width: 900px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .topbar, .builder-header { flex-direction: column; align-items: flex-start; }
+}
