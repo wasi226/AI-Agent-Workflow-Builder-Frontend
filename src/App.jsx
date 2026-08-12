@@ -8,8 +8,10 @@ const defaultUserMap = {
 
 const triggerOptions = ['manual', 'webhook'];
 
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000';
+
 async function graphqlRequest(query, variables = {}) {
-  const response = await fetch('http://localhost:4000/graphql', {
+  const response = await fetch(`${API_BASE_URL}/graphql`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ query, variables }),
